@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pro Textes et Informatique | Services Digitaux</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="hero-section text-center text-white">
+    <div class="container">
+        <div class="badge-promo mb-3">🚀 Offre : -10% pour les 20 premiers clients !</div>
+        <h1 class="display-4 fw-bold">Pro Textes et <span class="text-yellow">Informatique</span></h1>
+        <p class="lead mb-4">Solutions rédactionnelles et informatiques de haute qualité.</p>
+        <div class="d-flex justify-content-center gap-3">
+            <a href="#services" class="btn btn-outline-light btn-lg">Nos Services</a>
+            <a href="https://wa.me/221771101178" class="btn btn-whatsapp btn-lg" target="_blank">
+                <i class="fab fa-whatsapp"></i> Commander
+            </a>
+        </div>
+    </div>
+</header>
+
+<section id="services" class="container my-5">
+    <div class="text-center mb-5">
+        <h2 class="section-title">Nos Services Professionnels</h2>
+        <div class="title-underline"></div>
+    </div>
+
+    <div class="row g-4">
+        <div class="col-md-4">
+            <div class="service-card h-100">
+                <div class="icon-box"><i class="fas fa-keyboard"></i></div>
+                <h4>Saisie de documents</h4>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check"></i> Simple : 500 FCFA</li>
+                    <li><i class="fas fa-check"></i> Avancée : 700 FCFA</li>
+                    <li><i class="fas fa-clock text-danger"></i> Urgent 24h : 1 000 FCFA</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card h-100 highlight">
+                <div class="icon-box"><i class="fas fa-file-invoice"></i></div>
+                <h4>CV Professionnel</h4>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check"></i> Classique : 3 500 FCFA</li>
+                    <li><i class="fas fa-star text-warning"></i> Offre lancement : 2 500 FCFA</li>
+                    <li><i class="fas fa-plus-circle"></i> Premium + LM : 7 000 FCFA</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card h-100">
+                <div class="icon-box"><i class="fas fa-book"></i></div>
+                <h4>Mémoire & Rapport</h4>
+                <p>Mise en page complète et correction.</p>
+                <div class="price-tag">10 000 – 20 000 FCFA</div>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card h-100">
+                <div class="icon-box"><i class="fab fa-windows"></i></div>
+                <h4>Installation Office</h4>
+                <ul class="list-unstyled">
+                    <li><i class="fas fa-check"></i> Simple : 5 000 FCFA</li>
+                    <li><i class="fas fa-check"></i> Complète : 7 000 FCFA</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card h-100">
+                <div class="icon-box"><i class="fas fa-pen-nib"></i></div>
+                <h4>Textes Personnalisés</h4>
+                <ul class="list-unstyled">
+                    <li>Court : 1 500 – 2 000 FCFA</li>
+                    <li>Long : 5 000 – 8 000 FCFA</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="service-card h-100">
+                <div class="icon-box"><i class="fas fa-paint-brush"></i></div>
+                <h4>Design & Logos</h4>
+                <ul class="list-unstyled">
+                    <li>Simple : 5 000 FCFA</li>
+                    <li>Cartes de visite : dès 2 500 FCFA</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="gallery-section py-5 bg-light">
+    <div class="container">
+        <h2 class="text-center mb-5">Réalisations Récentes</h2>
+        <div class="row g-3">
+            <div class="col-md-4"><div class="gallery-item"><img src="Images/cv.jpg" class="img-fluid" alt="CV"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="Images/logo.png.jpeg" class="img-fluid" alt="Logo"></div></div>
+            <div class="col-md-4"><div class="gallery-item"><img src="Images/carte de visite.png" class="img-fluid" alt="Carte"></div></div>
+        </div>
+    </div>
+</section>
+
+<section class="container my-5">
+    <div class="row justify-content-center">
+        <div class="col-md-8">
+            <div class="form-container">
+                <h2 class="text-center mb-4"><i class="fas fa-paper-plane text-primary"></i> Passer une commande</h2>
+                <form id="whatsappForm">
+                    <div class="row">
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold">Votre Nom</label>
+                            <input type="text" class="form-control custom-input" id="name" placeholder="Ex: Jean Diop" required>
+                        </div>
+                        <div class="col-md-6 mb-3">
+                            <label class="form-label fw-bold">Service souhaité</label>
+                            <select class="form-select custom-input" id="service" required>
+                                <option value="">-- Sélectionnez --</option>
+                                <option value="Saisie de documents">Saisie de documents</option>
+                                <option value="CV professionnel">CV professionnel</option>
+                                <option value="Installation Microsoft Office">Installation Office</option>
+                                <option value="Création de logo">Création de logo / Design</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-bold">Détails de votre projet</label>
+                        <textarea class="form-control custom-input" id="details" rows="3" placeholder="Décrivez votre besoin ici..."></textarea>
+                    </div>
+                    <button type="submit" class="btn btn-success w-100 py-3 fw-bold">
+                        <i class="fab fa-whatsapp"></i> ENVOYER SUR WHATSAPP
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</section>
+
+<footer class="text-center py-4 text-white">
+    <div class="container">
+        <p class="mb-1">&copy; 2026 Pro Textes et Informatique</p>
+        <p class="small">📞 77 110 11 78 / 75 745 72 09</p>
+        <div class="social-links mt-2">
+            <i class="fab fa-facebook me-3"></i>
+            <i class="fab fa-instagram"></i>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
