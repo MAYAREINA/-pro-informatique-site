@@ -1,0 +1,137 @@
+:root {
+    --main-purple: #6a0dad;
+    --dark-purple: #4b097d;
+    --yellow: #ffdd00;
+    --whatsapp-green: #25D366;
+    --bg-light: #f8f9fa;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #fff;
+    color: #333;
+}
+
+.text-yellow { color: var(--yellow); }
+
+/* Hero Section */
+.hero-section {
+    background: linear-gradient(135deg, var(--main-purple) 0%, var(--dark-purple) 100%);
+    padding: 100px 0;
+    clip-path: polygon(0 0, 100% 0, 100% 90%, 0% 100%);
+}
+
+.badge-promo {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.2);
+    padding: 5px 15px;
+    border-radius: 50px;
+    font-size: 0.9rem;
+    border: 1px solid var(--yellow);
+}
+
+.btn-whatsapp {
+    background-color: var(--whatsapp-green);
+    color: white;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background-color: #1ebd5b;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* Service Cards */
+.section-title {
+    font-weight: 700;
+    color: var(--main-purple);
+}
+
+.title-underline {
+    width: 60px;
+    height: 4px;
+    background: var(--yellow);
+    margin: 10px auto;
+}
+
+.service-card {
+    background: white;
+    border: none;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    transition: 0.4s;
+    text-align: center;
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 40px rgba(106, 13, 173, 0.15);
+}
+
+.service-card.highlight {
+    border-top: 5px solid var(--yellow);
+}
+
+.icon-box {
+    width: 60px;
+    height: 60px;
+    background: rgba(106, 13, 173, 0.1);
+    color: var(--main-purple);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    margin: 0 auto 20px;
+}
+
+.price-tag {
+    font-weight: bold;
+    color: var(--main-purple);
+    font-size: 1.1rem;
+    margin-top: 15px;
+}
+
+/* Gallery */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery-item img {
+    transition: 0.5s;
+    cursor: pointer;
+}
+
+.gallery-item:hover img {
+    transform: scale(1.1);
+}
+
+/* Form Section */
+.form-container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+}
+
+.custom-input {
+    border: 1px solid #eee;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.custom-input:focus {
+    border-color: var(--main-purple);
+    box-shadow: none;
+}
+
+/* Footer */
+footer {
+    background-color: var(--dark-purple);
+}
